@@ -1,9 +1,8 @@
 <img src="./terminal.svg" alt="bagi@tumbleweed fastfetch" width="100%" />
 
 #### `$ cat ./.bio`
-
 ```ini
-# ~/.bio — a self-taught developer that plan to conquer a CS degree
+# ~/.bio — a self-taught developer planning to pursue a CS degree
 # drawn to low-level engineering & high-performance languages
 # (C/C++, Rust, and pragmatic exceptions like Go)
 
@@ -11,14 +10,14 @@
 focus    = "fighting the borrow checker in Rust & building my blog"
 topics   = ["systems programming", "CLI/TUI tooling", "offline Rockbox DAPs"]
 pronouns = "any / agender"
-fun_fact = "i started to like high-performance software cause my hardware is awful"
-status   = "im focusing on my own projects to learning by myself, not looking for contribute on any project"
+fun_fact = "I started liking high-performance software because my hardware is awful"
+status   = "focusing on solo projects to learn on my own; not looking to contribute right now"
 ```
 ---
 
-./stack --list
+ #### `$ ./stack --list`
 
-<p>
+<p align="center">
   <img src="https://img.shields.io/badge/Rust-0a0d14?style=flat-square&logo=rust&logoColor=4d9eff" height="28" alt="Rust" />&nbsp;
   <img src="https://img.shields.io/badge/C-0a0d14?style=flat-square&logo=c&logoColor=4d9eff" height="28" alt="C" />&nbsp;
   <img src="https://img.shields.io/badge/C%2B%2B-0a0d14?style=flat-square&logo=cplusplus&logoColor=4d9eff" height="28" alt="C++" />&nbsp;
@@ -30,10 +29,9 @@ status   = "im focusing on my own projects to learning by myself, not looking fo
   <img src="https://img.shields.io/badge/Astro-0a0d14?style=flat-square&logo=astro&logoColor=4d9eff" height="28" alt="Astro" />
 </p>
 
-./links --open
-HTML
+#### `$ ./links --open`
 
-<p>
+<p align="center">
   <a href="https://bagi-sh.github.io">
     <img src="https://img.shields.io/badge/bagi--sh.github.io-0a0d14?style=flat-square&logo=astro&logoColor=4d9eff" height="28" alt="Website" />
   </a>&nbsp;
