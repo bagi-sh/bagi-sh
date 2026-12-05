@@ -1,0 +1,62 @@
+<svg width="840" height="255" viewBox="0 0 840 255" fill="none" xmlns="http://www.w3.org/2000/svg">
+  
+  <rect width="840" height="255" fill="#05060a" />
+  <rect x="8" y="8" width="824" height="239" fill="#0a0d14" stroke="#2d3954" stroke-width="1" />
+
+  
+  <rect x="8" y="8" width="824" height="28" fill="#111622" stroke="#2d3954" stroke-width="1" />
+  <text x="22" y="26" fill="#4d9eff" font-family="&#39;JetBrains Mono&#39;, &#39;Fira Code&#39;, ui-monospace, monospace" font-size="12" font-weight="bold">
+    [bagi@tumbleweed:~]
+  </text>
+  <text x="818" y="26" text-anchor="end" fill="#6e7a94" font-family="&#39;JetBrains Mono&#39;, &#39;Fira Code&#39;, ui-monospace, monospace" font-size="11">
+    niri :: foot :: tmux
+  </text>
+
+  
+  <text x="24" y="60" font-family="&#39;JetBrains Mono&#39;, &#39;Fira Code&#39;, ui-monospace, monospace" font-size="13">
+    <tspan fill="#4d9eff" font-weight="bold">$</tspan>
+    <tspan fill="#ffffff"> fastfetch</tspan>
+  </text>
+
+  
+  <g font-family="&#39;JetBrains Mono&#39;, &#39;Fira Code&#39;, ui-monospace, monospace" font-size="12" fill="#4d9eff" xml:space="preserve">
+    <text x="28" y="88">      _______</text>
+    <text x="28" y="104">   .-'       `-.</text>
+    <text x="28" y="120">  /   _______   \</text>
+    <text x="28" y="136"> |   /  ___  \   |</text>
+    <text x="28" y="152"> |  |  /   \  |  |</text>
+    <text x="28" y="168"> |  |  \___/  |  |</text>
+    <text x="28" y="184">  \  \_______/  /</text>
+    <text x="28" y="200">   `-.........-'</text>
+  </g>
+
+  
+  <g font-family="&#39;JetBrains Mono&#39;, &#39;Fira Code&#39;, ui-monospace, monospace" font-size="12.5">
+    <text x="210" y="86">
+      <tspan fill="#4d9eff" font-weight="bold">bagi</tspan><tspan fill="#6e7a94">@</tspan><tspan fill="#4d9eff" font-weight="bold">tumbleweed</tspan>
+    </text>
+    <text x="210" y="101" fill="#2d3954">---------------</text>
+
+    <text x="210" y="120">
+      <tspan fill="#4d9eff">os</tspan><tspan fill="#6e7a94">       :: </tspan><tspan fill="#c8d0e0">openSUSE Tumbleweed (x86_64)</tspan>
+    </text>
+    <text x="210" y="138">
+      <tspan fill="#4d9eff">wm</tspan><tspan fill="#6e7a94">       :: </tspan><tspan fill="#c8d0e0">Niri (Wayland)</tspan>
+    </text>
+    <text x="210" y="156">
+      <tspan fill="#4d9eff">shell</tspan><tspan fill="#6e7a94">    :: </tspan><tspan fill="#c8d0e0">fish + starship</tspan>
+    </text>
+    <text x="210" y="174">
+      <tspan fill="#4d9eff">terminal</tspan><tspan fill="#6e7a94"> :: </tspan><tspan fill="#c8d0e0">foot + tmux</tspan>
+    </text>
+    <text x="210" y="192">
+      <tspan fill="#4d9eff">editor</tspan><tspan fill="#6e7a94">   :: </tspan><tspan fill="#c8d0e0">Neovim</tspan>
+    </text>
+    <text x="210" y="210">
+      <tspan fill="#4d9eff">status</tspan><tspan fill="#6e7a94">   :: </tspan><tspan fill="#c8d0e0">self-taught dev (pre-uni)</tspan>
+    </text>
+    <text x="210" y="228">
+      <tspan fill="#4d9eff">focus</tspan><tspan fill="#6e7a94">    :: </tspan><tspan fill="#c8d0e0">low-level &amp; high-performance systems</tspan>
+    </text>
+  </g>
+</svg>
