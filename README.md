@@ -26,14 +26,13 @@ status   = "focusing on solo projects to learn on my own; not looking to contrib
   <img src="https://img.shields.io/badge/Lua-0a0d14?style=flat-square&logo=lua&logoColor=4d9eff" height="28" alt="Lua" />&nbsp;
   <img src="https://img.shields.io/badge/Bash-0a0d14?style=flat-square&logo=gnubash&logoColor=4d9eff" height="28" alt="Bash" />&nbsp;
   <img src="https://img.shields.io/badge/TypeScript-0a0d14?style=flat-square&logo=typescript&logoColor=4d9eff" height="28" alt="TypeScript" />&nbsp;
-  <img src="https://img.shields.io/badge/Astro-0a0d14?style=flat-square&logo=astro&logoColor=4d9eff" height="28" alt="Astro" />
 </p>
 
 #### `$ ./links --open`
 
 <p align="center">
   <a href="https://bagi-sh.github.io">
-    <img src="https://img.shields.io/badge/bagi--sh.github.io-0a0d14?style=flat-square&logo=astro&logoColor=4d9eff" height="28" alt="Website" />
+    <img src="https://img.shields.io/badge/bagi--sh.github.io-0a0d14?style=flat-square&logo=firefox&logoColor=4d9eff" height="28" alt="Website" />
   </a>&nbsp;
   <a href="https://listenbrainz.org/user/bagi-sh">
     <img src="https://img.shields.io/badge/ListenBrainz-0a0d14?style=flat-square&logo=musicbrainz&logoColor=4d9eff" height="28" alt="ListenBrainz" />
